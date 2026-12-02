@@ -87,13 +87,17 @@ def source_label(value: str | None) -> str:
     key = SOURCE_ALIASES.get(value or "", value or "")
     return SOURCES.get(key, key or "—")
 
+# Start of the previous "welcome" default. Rows in the DB that still begin with
+# this are old defaults and get replaced by the new text on startup.
+LEGACY_WELCOME_PREFIX = "Assalomu alaykum {first_name}, Inventor innovation centerga"
+
 # Default bot message templates. Stored in the DB on first start and
 # editable in the admin panel (Messages page). {first_name} and {course}
 # are placeholders replaced with real values.
 DEFAULT_MESSAGES: dict[str, str] = {
     "welcome": (
-        "Assalomu alaykum {first_name}, Inventor innovation centerga xush kelibsiz! "
-        "Qanday yordam bera olaman? Agar kursda o'qimoqchi bo'lsangiz, kurslardan birini tanlang:\n"
+        "Assalomu alaykum {first_name}! Men Inventor o'quv markazining adminiman. "
+        "Sizga qanday yordam bera olaman? Agar kursda o'qimoqchi bo'lsangiz, kurslardan birini tanlang:\n"
         "1. Kompyuter savodxonlik\n"
         "2. Buxgalteriya 0 dan\n"
         "3. Glavbuxgalteriya\n"
