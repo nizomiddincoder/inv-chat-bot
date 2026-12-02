@@ -13,18 +13,15 @@
 - Telegram / ijtimoiy tarmoqlar: @inventor.kokand
 
 ## Kurslar
-1. **Kompyuter savodxonlik** — davomiyligi: 2 oy, narxi: 990000 so'm
-2. **Buxgalteriya 0 dan** — davomiyligi: 2 oy, narxi: 1500000 so'm
-3. **Glavbuxgalteriya** — davomiyligi: 2 oy, narxi: 2500000 so'm
-4. **Trading** — davomiyligi: 2 oy, narxi: 2500000 so'm
-5. **Sun'iy intellekt** — davomiyligi: 2 oy, narxi: 1500000 so'm
+1. **Kompyuter + Suniy intelekt** — davomiyligi: 2 oy, oylik to'lov: 980 000 so'm
+2. **Buxgalteriya 0 dan** — davomiyligi: 3 oy, oylik to'lov: 1 200 000 so'm
+3. **GlavBux** — davomiyligi: 2 oy, oylik to'lov: 1 500 000 so'm
+4. **Treyding-halol investitsiya** — davomiyligi: 3 oy, oylik to'lov: 2 000 000 so'm
+5. **Sun'iy intellekt** — davomiyligi: 2 oy, oylik to'lov: 1 500 000 so'm
+6. **HR kursi** — davomiyligi: 3 oy, oylik to'lov: 2 000 000 so'm
 
 (Keyingi guruhlar boshlanish sanalari:
-1. **Kompyuter savodxonlik** — 12-noyabr soat 14:00
-2. **Buxgalteriya 0 dan** — 12-noyabr soat 14:00
-3. **Glavbuxgalteriya** — 12-noyabr soat 14:00
-4. **Trading** — 12-noyabr soat 14:00
-5. **Sun'iy intellekt** — 12-noyabr soat 14:00
+
 
 ## Yozilish tartibi
 - Mijozdan ISM va TELEFON raqami olinadi (avval ism, keyin telefon).
