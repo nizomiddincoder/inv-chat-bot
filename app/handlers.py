@@ -142,7 +142,7 @@ def _handle_business_message(message: dict) -> None:
     if not text:
         tg.send_message(
             chat.get("id"),
-            "Iltimos, matn ko'rinishida yozing 🙏",
+            "🙏 Iltimos, matn ko'rinishida yozing.",
             business_connection_id=connection_id,
         )
         return
@@ -211,7 +211,7 @@ def _handle_private_message(message: dict) -> None:
         return
     text = message.get("text")
     if not text:
-        tg.send_message(chat.get("id"), "Iltimos, matn ko'rinishida yozing 🙏")
+        tg.send_message(chat.get("id"), "🙏 Iltimos, matn ko'rinishida yozing.")
         return
     # Admin commands (OWNER_CHAT_ID only) are intercepted before the flow.
     if _maybe_handle_admin_command(chat["id"], text, business_connection_id=None):
@@ -433,7 +433,7 @@ def _maybe_handle_admin_command(chat_id: int, text: str, business_connection_id:
         log.info("Admin command %s rejected: chat %s is not OWNER_CHAT_ID", command, chat_id)
         tg.send_message(
             chat_id,
-            "Bu buyruq faqat admin uchun 🙅",
+            "🙅 Bu buyruq faqat admin uchun.",
             business_connection_id=business_connection_id,
         )
         return True
@@ -559,7 +559,7 @@ def _handle_callback_query(callback: dict) -> None:
 
     courses = {c.id: c for c in get_enabled_courses()}
     course = courses.get(course_id)
-    tg.answer_callback(callback.get("id", ""), "Tanlandi ✅")
+    tg.answer_callback(callback.get("id", ""), "✅ Tanlandi")
     if course is None:
         # Course was disabled or deleted — show the welcome screen again.
         _send_welcome(chat_id, user, connection_id)

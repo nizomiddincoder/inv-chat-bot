@@ -42,7 +42,7 @@ def _seed_defaults() -> None:
     Existing rows are never overwritten — the admin panel owns them after that.
     """
     from .models import BotMessage, Course, MessageTemplate, Setting
-    from .services import DEFAULT_MESSAGES, DEFAULT_TEMPLATES, LEGACY_WELCOME_PREFIX
+    from .services import DEFAULT_MESSAGES, DEFAULT_TEMPLATES, LEGACY_WELCOME_PREFIXES
 
     with SessionLocal() as session:
         if session.query(Course).count() == 0:
@@ -54,7 +54,7 @@ def _seed_defaults() -> None:
             row = session.get(BotMessage, key)
             if row is None:
                 session.add(BotMessage(key=key, text=text))
-            elif key == "welcome" and (row.text or "").startswith(LEGACY_WELCOME_PREFIX):
+            elif key == "welcome" and (row.text or "").startswith(LEGACY_WELCOME_PREFIXES):
                 # Old default still in the DB (never edited in the admin panel):
                 # switch it to the new greeting. Admin-edited texts are kept.
                 row.text = text

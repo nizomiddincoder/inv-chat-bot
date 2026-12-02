@@ -89,36 +89,40 @@ def source_label(value: str | None) -> str:
 
 # Start of the previous "welcome" default. Rows in the DB that still begin with
 # this are old defaults and get replaced by the new text on startup.
-LEGACY_WELCOME_PREFIX = "Assalomu alaykum {first_name}, Inventor innovation centerga"
+LEGACY_WELCOME_PREFIXES = (
+    "Assalomu alaykum {first_name}, Inventor innovation centerga",
+    "Assalomu alaykum {first_name}! Men Inventor o'quv markazining adminiman.",
+)
 
 # Default bot message templates. Stored in the DB on first start and
 # editable in the admin panel (Messages page). {first_name} and {course}
 # are placeholders replaced with real values.
 DEFAULT_MESSAGES: dict[str, str] = {
     "welcome": (
-        "Assalomu alaykum {first_name}! Men Inventor o'quv markazining adminiman. "
-        "Sizga qanday yordam bera olaman? Agar kursda o'qimoqchi bo'lsangiz, kurslardan birini tanlang:\n"
-        "1. Kompyuter savodxonlik\n"
-        "2. Buxgalteriya 0 dan\n"
-        "3. Glavbuxgalteriya\n"
-        "4. Trading\n"
-        "5. Sun'iy intellekt\n\n"
-        "Kursni tanlash uchun quyidagi tugmalardan birini bosing yoki raqamini yozing."
+        "👋 Assalomu alaykum {first_name}! Men INVENTOR o'quv markazining adminiman.\n"
+        "✨ Sizga qanday yordam bera olaman?\n"
+        "📚 Agar kursda o'qimoqchi bo'lsangiz, kurslardan birini tanlang:\n"
+        "1️⃣ Kompyuter savodxonlik\n"
+        "2️⃣ Buxgalteriya 0 dan\n"
+        "3️⃣ Glavbuxgalteriya\n"
+        "4️⃣ Trading\n"
+        "5️⃣ Sun'iy intellekt\n\n"
+        "👇 Kursni tanlash uchun quyidagi tugmalardan birini bosing yoki raqamini yozing."
     ),
-    "after_course": "Javobingiz uchun rahmat! Ismingizni yozib qoldiring.",
-    "after_name": "Telefon raqamingizni qoldiring, admin tez orada aloqaga chiqadi.",
+    "after_course": "🙏 Javobingiz uchun rahmat! Ismingizni yozib qoldiring.",
+    "after_name": "📱 Telefon raqamingizni qoldiring, admin tez orada aloqaga chiqadi.",
     "after_phone": (
-        "Kechirasiz, telefon raqamini tushunmadim. Iltimos, raqamni quyidagi "
+        "⚠️ Kechirasiz, telefon raqamini tushunmadim. Iltimos, raqamni quyidagi "
         "formatlardan birida yuboring: +998901234567, 998901234567 yoki 901234567."
     ),
     "name_invalid": (
-        "Kechirasiz, ismni to'g'ri yozing (2 dan 50 gacha harf, raqam va havolasiz)."
+        "⚠️ Kechirasiz, ismni to'g'ri yozing (2 dan 50 gacha harf, raqam va havolasiz)."
     ),
     "name_edited": (
-        "Ismingiz tahrirlandi ✅ Endi telefon raqamingizni yuboring."
+        "✅ Ismingiz tahrirlandi! Endi telefon raqamingizni yuboring."
     ),
-    "finish": "Rahmat! Ma'lumotlaringiz qabul qilindi, admin tez orada bog'lanadi.",
-    "out_of_hours": "Hozir ish vaqtimiz tugagan, ertaga javob beramiz.",
+    "finish": "🎉 Rahmat! Ma'lumotlaringiz qabul qilindi, admin tez orada bog'lanadi.",
+    "out_of_hours": "🌙 Hozir ish vaqtimiz tugagan, ertaga javob beramiz.",
 }
 
 
